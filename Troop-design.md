@@ -1,3 +1,5 @@
+### Skill/Proficiency distribution table
+
 | Skill | Proficiency |
 |:-----:|:-----------:|
 | 1     | 75          |
